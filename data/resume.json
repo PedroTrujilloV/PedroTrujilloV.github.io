@@ -739,7 +739,7 @@
           },
           {
             "title": "AI Impact Assessment: AgroClima AI",
-            "category": "AI, Reinforcement Learning, Q-Learning, Objective-Oriented RL Reward Design",
+            "category": "AI, AI Ethics, AI Impact Assessment, XAI, Accountability and Attribution of Responsibility, Transparency, Fairness, Bias, AI Explainability and Interpretability, Data Privacy and Security, Safety, Human in-the-loop, AI Governance and Regulation",
             "nbviewerLink": "https://pedrotrujillov.github.io/AI-Impact-Assessment-Example/index.html",
             "githubLink": "https://pedrotrujillov.github.io/AI-Impact-Assessment-Example/index.html",            
             "imageSrc": "https://github.com/PedroTrujilloV/AI-Impact-Assessment-Example/blob/main/docs/diagrams/AgroClimaAIm.jpg?raw=true",
