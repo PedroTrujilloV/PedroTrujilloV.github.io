@@ -739,7 +739,7 @@
           },
           {
             "title": "AI Impact Assessment: AgroClima AI",
-            "category": "AI, AI Ethics, AI Impact Assessment, XAI, Accountability and Attribution of Responsibility, Transparency, Fairness, Bias, AI Explainability and Interpretability, Data Privacy and Security, Safety, Human in-the-loop, AI Governance and Regulation",
+            "category": "AI Ethics, AIIA, XAI, Accountability, Transparency, Fairness, Bias, Interpretability, Data Privacy and Security, Human in-the-loop, AI Governance",
             "nbviewerLink": "https://pedrotrujillov.github.io/AI-Impact-Assessment-Example/index.html",
             "githubLink": "https://pedrotrujillov.github.io/AI-Impact-Assessment-Example/index.html",            
             "imageSrc": "https://github.com/PedroTrujilloV/AI-Impact-Assessment-Example/blob/main/docs/diagrams/AgroClimaAIm.jpg?raw=true",
