@@ -58,6 +58,39 @@
           },
           
           "AI Ethics & Safety": {
+            "Ethic Dilemma": 0.9,
+            "Deontology": 0.9,
+            "Utilitarianism": 0.9,
+            "Virtue Ethics": 0.9,
+            "International Human Rights Law (IHRL)": 0.9,
+            "Epistemic Bubbles": 0.9,
+            "Risk Assessment and Mitigation": 0.9,
+            "Algorithmic Discrimination by Disparate Impact": 0.9,
+            "Algorithmic Transparency": 0.9,
+            "Right to Explanation and XAI": 0.9,
+            "Due Process and Right to Object": 0.9,
+            "Human-Centered Design": 0.9,
+            "Human-in-the-Loop (HITL)": 0.9,
+            "Meaningful Human Oversight": 0.8,
+            "Accountability and Attribution of Responsibility": 0.8,
+            "Privacy and Personal Data Protection": 0.8,
+            "Proportionality and Necessity": 0.8,
+            "AI Governance": 0.8,
+            "Algorithmic Bias": 0.8,
+            "Data Quality and Representativeness": 0.7,
+            "Justice and Fairness Metrics": 0.7,
+            "Responsible AI": 0.7,
+            "Non-maleficence": 0.7,
+            "Digital Exclusion": 0.7,
+            "Common Good and Democratic Deficit": 0.7,
+            "Traceability and Auditability": 0.7,
+            "Participation and Prior Consultation": 0.7,
+            "Dignity and Autonomy": 0.6,
+            "Environmental Sustainability": 0.6,
+            "Traditional Knowledge vs. Technology": 0.6,
+            "Institutional Trust": 0.6,
+            "Data Security": 0.5,
+            "AI Impact Assessment (AIIA)": 0.5,
             "Fairness metrics": 0.3,
             "Reinforcement Learning from Human Feedback (LRHF)": 0.2
           },
@@ -703,7 +736,16 @@
             "githubLink": "https://github.com/PedroTrujilloV/ReinforcementLearningQLearningTwoGridworldAgent/blob/main/A_Reinforcement_Learning_Agent_Solving_A_Two_Room_Gridworld_Challenge_Using_Q_Learning_And_Adopting_An_Objective_Oriented_RL_Reward_Design_by_PedroTrujillo.ipynb",
             "imageSrc": "https://github.com/PedroTrujilloV/ReinforcementLearningQLearningTwoGridworldAgent/blob/main/assets/env_grid.png?raw=true",
             "description": "A Reinforcement Learning Agent Solving A Two-Room Gridworld Challenge Using Q-Learning And Adopting An Objective-Oriented RL Reward Design. The environment consists of two rooms separated by a vertical wall, featuring a locked door in the middle. The agent spawns in the left room, and its objective is to reach the exit square in the right room (the position of which is unknown to the agent at the start)"
+          },
+          {
+            "title": "AI Impact Assessment: AgroClima AI",
+            "category": "AI, Reinforcement Learning, Q-Learning, Objective-Oriented RL Reward Design",
+            "nbviewerLink": "https://pedrotrujillov.github.io/AI-Impact-Assessment-Example/index.html",
+            "githubLink": "https://pedrotrujillov.github.io/AI-Impact-Assessment-Example/index.html",            
+            "imageSrc": "https://github.com/PedroTrujilloV/AI-Impact-Assessment-Example/blob/main/docs/diagrams/AgroClimaAIm.jpg?raw=true",
+            "description": "AgroClima AI is an AI system of Colombia's Ministry of Agriculture, in alliance with a public university, an agricultural federation, and a technology company, that recommends sowing dates, fertilizer amounts, and climatic and phytosanitary alerts to small and medium-sized producers, and predicts yields; the Ministry plans to scale it nationally and use it to prioritize credit, subsidies, insurance, and technical assistance."
           }
+
         ]
       },
       {
